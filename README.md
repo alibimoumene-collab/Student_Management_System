@@ -1,5 +1,5 @@
 Student Management System
-Project Status: Initial
+Project Status: Reviewed
 This project manages student records.
 Developed by: TEAM 3 G01
 Feature 1: Search students by ID.
